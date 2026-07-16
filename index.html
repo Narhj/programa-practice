@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cómo instalar Visual Studio Code</title>
+  <link rel="stylesheet" href="css\estilos.css" />
+</head>
+<body>
+
+<!-- ════════════════ HERO ════════════════ -->
+<header>
+  <p class="hero-badge">Tutorial de instalación</p>
+  <h1>Cómo instalar <span>Visual Studio Code</span></h1>
+  <p>Guía paso a paso para configurar el editor de código más popular del mundo en tu computador.</p>
+</header>
+
+<!-- ════════════════ ÍNDICE ════════════════ -->
+<nav class="nav-section" aria-label="Contenido del tutorial">
+  <h2>// Contenido del tutorial</h2>
+  <ol>
+    <li><a href="#que-es">¿Qué es Visual Studio Code?</a></li>
+    <li><a href="#requisitos">Requisitos del sistema</a></li>
+    <li><a href="#descarga">Descargar el instalador</a></li>
+    <li><a href="#instalacion">Ejecutar la instalación</a></li>
+    <li><a href="#configuracion">Configuración inicial recomendada</a></li>
+    <li><a href="#extensiones">Instalar extensiones esenciales</a></li>
+  </ol>
+</nav>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 1 ════════════════ -->
+<section id="que-es" class="step-section">
+  <p class="step-number">// paso 01</p>
+  <h2>¿Qué es Visual Studio Code?</h2>
+  <p>
+    Visual Studio Code (VS Code) es un editor de código fuente gratuito y de código abierto
+    desarrollado por Microsoft. Es liviano, potente y compatible con Windows, macOS y Linux.
+  </p>
+  <p>
+    Es usado por millones de desarrolladores en todo el mundo gracias a su soporte para
+    cientos de lenguajes de programación, su sistema de extensiones y su integración con Git.
+  </p>
+
+  <div class="step-img-wrap">
+    <img
+      src="img\Pag Principal.webp"
+      alt="Logo de Visual Studio Code"
+      style="max-height:160px;"
+      onerror="this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/512px-Visual_Studio_Code_1.35_icon.svg.png';"
+    />
+    <p class="img-caption">Ícono oficial de Visual Studio Code</p>
+  </div>
+
+  <div class="tip">
+    <strong>Nota:</strong> VS Code no es lo mismo que Visual Studio. Son productos distintos de Microsoft.
+    VS Code es ligero y enfocado en edición de código; Visual Studio es un IDE completo y más pesado.
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 2 ════════════════ -->
+<section id="requisitos" class="step-section">
+  <p class="step-number">// paso 02</p>
+  <h2>Requisitos del sistema</h2>
+  <p>Antes de instalar, verifica que tu equipo cumple con los requisitos mínimos:</p>
+
+  <div class="step-img-wrap">
+    <img
+      src="imagenes/sistemas-operativos.png"
+      alt="Sistemas operativos compatibles con VS Code"
+      onerror="this.style.display='none';"
+    />
+    <p class="img-caption">VS Code es compatible con Windows, macOS y Linux</p>
+  </div>
+
+  <ul class="sub-steps">
+    <li>
+      <span class="icon">🖥️</span>
+      <div><strong>Sistema operativo:</strong> Windows 10/11, macOS 10.15 o superior, o distribución Linux moderna (Ubuntu, Debian, Fedora, etc.)</div>
+    </li>
+    <li>
+      <span class="icon">💾</span>
+      <div><strong>Almacenamiento:</strong> Al menos 500 MB de espacio libre en disco.</div>
+    </li>
+    <li>
+      <span class="icon">🧠</span>
+      <div><strong>RAM:</strong> Mínimo 1 GB (se recomienda 4 GB o más para un uso cómodo).</div>
+    </li>
+    <li>
+      <span class="icon">🌐</span>
+      <div><strong>Conexión a internet:</strong> Necesaria solo para la descarga y para instalar extensiones después.</div>
+    </li>
+  </ul>
+</section>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 3 ════════════════ -->
+<section id="descarga" class="step-section">
+  <p class="step-number">// paso 03</p>
+  <h2>Descargar el instalador</h2>
+  <p>
+    Visita el sitio oficial de VS Code para descargar la versión correcta para tu sistema operativo.
+    Siempre descarga desde la página oficial para evitar versiones modificadas o con malware.
+  </p>
+
+  <div class="step-img-wrap">
+    <img
+      src="img\Pag Descarga.webp"
+      alt="Página oficial de descarga de VS Code"
+      onerror="this.style.display='none';"
+    />
+    <p class="img-caption">
+      Sitio oficial: <a href="https://code.visualstudio.com" target="_blank">code.visualstudio.com</a>
+    </p>
+  </div>
+
+  <ul class="sub-steps">
+    <li>
+      <span class="icon">1️⃣</span>
+      <div>Abre tu navegador y ve a <strong>https://code.visualstudio.com</strong></div>
+    </li>
+    <li>
+      <span class="icon">2️⃣</span>
+      <div>Haz clic en el botón azul <strong>"Download for Windows"</strong> (o el sistema que corresponda). El sitio detecta automáticamente tu sistema operativo.</div>
+    </li>
+    <li>
+      <span class="icon">3️⃣</span>
+      <div>El archivo descargado tendrá un nombre como <strong>VSCodeUserSetup-x64-1.xx.x.exe</strong> en Windows.</div>
+    </li>
+  </ul>
+
+  <div class="code-block">
+    <span class="cm"># Alternativa: instalar desde terminal en Ubuntu/Debian</span><br/>
+    <span class="kw">sudo</span> apt-get install wget gpg<br/>
+    <span class="kw">wget</span> -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor &gt; packages.microsoft.gpg<br/>
+    <span class="kw">sudo</span> apt install code
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 4 ════════════════ -->
+<section id="instalacion" class="step-section">
+  <p class="step-number">// paso 04</p>
+  <h2>Ejecutar la instalación</h2>
+  <p>
+    Una vez descargado el instalador, sigue estos pasos para instalarlo en <strong>Windows</strong>
+    (el proceso en macOS y Linux es similar pero más sencillo).
+  </p>
+
+  <!-- Carrusel de imágenes del instalador -->
+  <div class="carousel" id="carousel-instalacion">
+    <div class="carousel-track">
+      <figure class="carousel-slide">
+        <img src="img\Int Paso 1.webp" alt="Paso 1: Acuerdo de licencia" onerror="this.closest('.carousel-slide').style.display='none';" />
+        <figcaption class="img-caption">Paso 1 — Acuerdo de licencia</figcaption>
+      </figure>
+      <figure class="carousel-slide">
+        <img src="img/Int Paso 2.webp" alt="Paso 2: Carpeta de instalación" onerror="this.closest('.carousel-slide').style.display='none';" />
+        <figcaption class="img-caption">Paso 2 — Carpeta de instalación</figcaption>
+      </figure>
+      <figure class="carousel-slide">
+        <img src="img/Int Paso 3.webp" alt="Paso 3: Tareas adicionales" onerror="this.closest('.carousel-slide').style.display='none';" />
+        <figcaption class="img-caption">Paso 3 — Menu de inicio</figcaption>
+      </figure>
+      <figure class="carousel-slide">
+        <img src="img/Int Paso 4.webp" alt="Paso 4: Instalando" onerror="this.closest('.carousel-slide').style.display='none';" />
+        <figcaption class="img-caption">Paso 4 — Tareas adicionales</figcaption>
+      </figure>
+      <figure class="carousel-slide">
+        <img src="img/Int Paso 5.webp" alt="Paso 5: Instalación completada" onerror="this.closest('.carousel-slide').style.display='none';" />
+        <figcaption class="img-caption">Paso 5 — Listo para instalación</figcaption>
+      </figure>
+    </div>
+
+    <div class="carousel-controls">
+      <button class="carousel-btn" data-carousel="carousel-instalacion" data-dir="-1" aria-label="Anterior">&#8592;</button>
+      <span class="carousel-counter" id="carousel-instalacion-counter">1 / 5</span>
+      <button class="carousel-btn" data-carousel="carousel-instalacion" data-dir="1"  aria-label="Siguiente">&#8594;</button>
+    </div>
+  </div>
+
+  <ul class="sub-steps">
+    <li>
+      <span class="icon">▶️</span>
+      <div>Haz <strong>doble clic</strong> sobre el archivo descargado para iniciar el instalador.</div>
+    </li>
+    <li>
+      <span class="icon">📄</span>
+      <div>Acepta el <strong>Acuerdo de licencia</strong> y haz clic en <strong>Siguiente</strong>.</div>
+    </li>
+    <li>
+      <span class="icon">📁</span>
+      <div>Elige la <strong>carpeta de instalación</strong> (la predeterminada funciona bien para la mayoría de usuarios).</div>
+    </li>
+    <li>
+      <span class="icon">☑️</span>
+      <div>
+        En la pantalla de <em>Tareas adicionales</em>, marca estas opciones recomendadas:<br/>
+        • Agregar al PATH<br/>
+        • Agregar opción "Abrir con Code" en el menú contextual<br/>
+        • Crear ícono en el escritorio
+      </div>
+    </li>
+    <li>
+      <span class="icon">🚀</span>
+      <div>Haz clic en <strong>Instalar</strong> y espera. Luego clic en <strong>Finalizar</strong>.</div>
+    </li>
+  </ul>
+
+  <div class="tip">
+    <strong>Consejo:</strong> Marcar "Agregar al PATH" te permitirá abrir VS Code desde la terminal
+    escribiendo <code style="color:var(--accent);font-family:'Courier New',monospace;">code .</code>
+    dentro de cualquier carpeta de proyecto.
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 5 ════════════════ -->
+<section id="configuracion" class="step-section">
+  <p class="step-number">// paso 05</p>
+  <h2>Configuración inicial recomendada</h2>
+  <p>
+    Al abrir VS Code por primera vez verás la pantalla de bienvenida. Aquí hay algunos ajustes
+    que conviene hacer desde el principio para trabajar más cómodamente.
+  </p>
+
+  <div class="step-img-wrap">
+    <img
+      src="img\Pag Principal.webp"
+      alt="Interfaz principal de VS Code"
+      onerror="this.style.display='none';"
+    />
+    <p class="img-caption">Interfaz principal de VS Code al abrirlo por primera vez</p>
+  </div>
+
+  <ul class="sub-steps">
+    <li>
+      <span class="icon">🎨</span>
+      <div><strong>Tema de color:</strong> Ve a <em>Archivo → Preferencias → Tema de color</em> y elige el que más te guste. El tema <em>Dark+</em> viene por defecto.</div>
+    </li>
+    <li>
+      <span class="icon">🔠</span>
+      <div><strong>Tamaño de fuente:</strong> Ve a <em>Archivo → Preferencias → Configuración</em> y busca "Font Size". Un tamaño de 14–16px es cómodo.</div>
+    </li>
+    <li>
+      <span class="icon">💾</span>
+      <div><strong>Guardado automático:</strong> Busca "Auto Save" en la configuración y cámbialo a <em>afterDelay</em>.</div>
+    </li>
+  </ul>
+
+  <div class="code-block">
+    <span class="cm">// Acceso rápido a la paleta de comandos</span><br/>
+    <span class="kw">Ctrl</span> + <span class="str">Shift</span> + P → escribe <span class="str">"Preferences: Open Settings"</span>
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- ════════════════ PASO 6 ════════════════ -->
+<section id="extensiones" class="step-section">
+  <p class="step-number">// paso 06</p>
+  <h2>Instalar extensiones esenciales</h2>
+  <p>
+    Las extensiones son el superpoder de VS Code. Puedes instalarlas desde el panel lateral
+    haciendo clic en el ícono de bloques o presionando <strong>Ctrl + Shift + X</strong>.
+  </p>
+
+  <div class="step-img-wrap">
+    <img
+      src="img\Panel de extensiones.webp"
+      alt="Panel de extensiones de VS Code"
+      onerror="this.style.display='none';"
+    />
+    <p class="img-caption">Panel de extensiones del Marketplace de VS Code</p>
+  </div>
+
+  <ul class="sub-steps">
+    <li>
+      <span class="icon">🌐</span>
+      <div><strong>Prettier – Code formatter:</strong> Formatea tu código automáticamente al guardar.</div>
+    </li>
+    <li>
+      <span class="icon">🔍</span>
+      <div><strong>ESLint:</strong> Detecta errores en JavaScript en tiempo real mientras escribes.</div>
+    </li>
+    <li>
+      <span class="icon">🖥️</span>
+      <div><strong>Live Server:</strong> Lanza un servidor local y recarga el navegador al guardar tu HTML/CSS.</div>
+    </li>
+    <li>
+      <span class="icon">🎨</span>
+      <div><strong>One Dark Pro:</strong> Un tema oscuro muy popular inspirado en el editor Atom.</div>
+    </li>
+    <li>
+      <span class="icon">📁</span>
+      <div><strong>Material Icon Theme:</strong> Añade íconos coloridos a archivos y carpetas del explorador lateral.</div>
+    </li>
+  </ul>
+
+  <div class="tip">
+    <strong>¡Listo!</strong> VS Code está instalado y configurado. Crea tu primer archivo con
+    <em>Archivo → Nuevo archivo</em>, guárdalo con extensión
+    <code style="color:var(--accent);font-family:'Courier New',monospace;">.html</code>
+    y empieza a programar.
+  </div>
+</section>
+
+<!-- ════════════════ FOOTER ════════════════ -->
+<footer>
+  <p>Tutorial elaborado como evidencia <span>GA6-220501096-AA4-EV01</span></p>
+  <p style="margin-top:6px;">Fundamentos en la implementación de componentes frontend · HTML · CSS · JS</p>
+</footer>
+
+<!-- ════════════════ BOTONES FLOTANTES ════════════════ -->
+<div class="fab-group">
+  <!-- Temas -->
+  <button id="btn-pastel" class="fab" data-tip="Tema amable" aria-label="Tema amable">🌸</button>
+  <button id="btn-light"  class="fab" data-tip="Tema claro"  aria-label="Tema claro">☀️</button>
+  <button id="btn-dark"   class="fab" data-tip="Tema oscuro" aria-label="Tema oscuro">🌙</button>
+  <!-- Volver arriba -->
+  <button id="btn-top"    class="fab" data-tip="Volver arriba" aria-label="Volver al inicio">↑</button>
+</div>
+
+<script src="js\script.js"></script>
+</body>
+</html>
